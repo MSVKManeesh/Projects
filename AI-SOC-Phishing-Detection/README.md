@@ -11,8 +11,8 @@
 
 An end-to-end AI-augmented SOC workflow that detects phishing emails, extracts Indicators of Compromise (IOCs), maps threats to MITRE ATT&CK, and auto-generates structured incident reports — using ChatGPT, Gemini, and Microsoft Copilot.
 
-**Built as a hands-on demonstration of how AI tools accelerate real SOC operations**, reducing manual phishing analysis time and producing consistent, structured threat intelligence outputs.
-
+**What it shows:** How a Tier 1 analyst can use AI tools to draft the first pass of a phishing report, while the analyst still checks every IOC against the original email.
+ 
 | What | Detail |
 |------|--------|
 | Role simulated | SOC Analyst (Tier 1) |
