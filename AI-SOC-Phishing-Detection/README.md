@@ -19,7 +19,7 @@ An end-to-end AI-augmented SOC workflow that detects phishing emails, extracts I
 | Emails analyzed | 5+ phishing samples |
 | AI tools used | ChatGPT, Gemini, Copilot, Claude |
 | Output format | Structured incident report (IOCs, risk level, mitigation) |
-| MITRE mapping | T1566.001 — Spearphishing Attachment |
+| MITRE mapping | T1566 Phishing |
 
 ## How to Use This Project
 
