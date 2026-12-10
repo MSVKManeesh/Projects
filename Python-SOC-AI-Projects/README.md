@@ -11,7 +11,7 @@ Started from zero Python knowledge and built a fully working AI-Powered SOC Inci
 
 ---
 
-# Python SOC Practice
+## Python SOC Practice
 
 Small Python scripts I wrote while learning, all pointed at SOC work: reading a log, counting failed logins, drafting a report.
 
