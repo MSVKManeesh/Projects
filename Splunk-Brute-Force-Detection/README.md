@@ -9,7 +9,7 @@
 
 ## 🚀 Project Overview
 
-An end-to-end brute force attack detection workflow built in Splunk SIEM — analyzing real SSH authentication logs, extracting attacker IPs using regex-based SPL queries, and visualizing attack patterns through a custom security monitoring dashboard.
+A brute force detection workflow in Splunk: sample SSH authentication logs are searched with SPL, the source IPs are pulled out with regex, and the results are shown on a two panel dashboard.
 
 **Demonstrates core SOC Analyst skills**: log ingestion, SPL query writing, regex extraction, threat detection, and dashboard-based security monitoring.
 
