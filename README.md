@@ -1,6 +1,6 @@
 # 👋 Hi, I'm MSVK Maneesh
 
-### AI-Augmented SOC Analyst | Cybersecurity & AI Projects Portfolio
+### SOC Analyst (L1) aspirant | Splunk, Wireshark, MITRE ATT&CK | Hyderabad
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/msvkmaneesh)
 [![GitHub](https://img.shields.io/badge/GitHub-MSVKManeesh-181717?logo=github&logoColor=white)](https://github.com/MSVKManeesh/Projects)
@@ -15,10 +15,9 @@
 |---|---|
 | 🎓 **Education** | BSc Computer Science — Aditya Degree College (2023–2026) |
 | 📍 **Location** | Hyderabad, Telangana, India |
-| 🎯 **Seeking** | Entry-level SOC Analyst or AI Security role |
+| 🎯 **Seeking** | Entry-level SOC Analyst (L1) role, Hyderabad, Bangalore or remote |
 | 🤖 **AI Tools** | ChatGPT · Gemini · Claude · Microsoft Copilot |
 | 🔐 **Core Skills** | Splunk SIEM · Wireshark · Nmap · Linux · Python · Prompt Engineering |
-| 📱 **Phone** | +91 93461 93981 |
 | 📧 **Email** | msvkmaneesh95@gmail.com |
 
 ---
@@ -59,12 +58,12 @@
 
 End-to-end AI-augmented SOC workflow using ChatGPT, Gemini, and Copilot to detect phishing emails, extract IOCs, map threats to MITRE ATT&CK, and auto-generate structured incident reports.
 
-**Impact:** Reduced phishing report generation time by 85% using AI-assisted prompt workflows
+**Result:** A repeatable prompt set that turns one phishing email into an IOC list, a risk level and a short incident report.
 
 | | |
 |---|---|
 | 🤖 AI Tools | ChatGPT · Gemini · Copilot · Claude |
-| 🎯 MITRE | T1566.001 Spearphishing Link |
+| 🎯 MITRE | T1566 Phishing |
 | 📊 Output | IOC list · Risk level · Mitigation steps · Awareness slides |
 
 [View Full Project →](./AI-SOC-Phishing-Detection)
@@ -75,9 +74,9 @@ End-to-end AI-augmented SOC workflow using ChatGPT, Gemini, and Copilot to detec
 
 ### 📊 Brute Force Detection using Splunk SIEM
 
-Analyzed SSH authentication logs in Splunk to detect brute-force login attempts using SPL queries and regex-based IP extraction. Built a real-time security monitoring dashboard.
+Searched sample SSH authentication logs in Splunk for repeated failed logins, extracted the source IPs with regex in SPL, and built a dashboard of the pattern.
 
-**Finding:** Identified attacker IP 192.168.1.10 with 10 consecutive failed SSH login attempts
+**Result:** The dashboard showed repeated failed logins from one IP in the sample log, with no successful login from that IP.
 
 ![Splunk Dashboard](Splunk-Brute-Force-Detection/Dashboard.png)
 
@@ -142,7 +141,7 @@ Developed a Bash-based file encryption and decryption tool using OpenSSL impleme
 
 ## Python SOC AI Projects
 
-> Built from scratch in 10 days — Zero Python knowledge to AI-Powered SOC Tool!!
+>  Small Python scripts for SOC practice, ending in one tool that drafts an incident report from a sample auth log.
 
 | Day | Project | Skill |
 |-----|---------|-------|
@@ -162,7 +161,10 @@ Developed a Bash-based file encryption and decryption tool using OpenSSL impleme
 - 🚨 Detects all FAILED login attempts
 - 🤖 Sends suspicious IPs to AI for analysis
 - 📄 Generates professional SOC incident report
-- ⚡ Reduces manual analysis time by 85%
+- ⚡Reads a sample SSH auth.log file
+  Lists the FAILED login attempts and the IPs behind them
+  Sends those lines to an AI model for a first-pass read
+  Prints a short incident report you can edit
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-AI%20API-orange)
@@ -186,11 +188,11 @@ Developed a Bash-based file encryption and decryption tool using OpenSSL impleme
 
 ## 👤 About Me
 
-BSc Computer Science graduate from Visakhapatnam and focused on AI-augmented cybersecurity — combining SOC skills (Splunk SIEM, Wireshark, Nmap, Linux) with practical AI tool usage (ChatGPT, Claude, Gemini, Copilot) to build modern security workflows.
+B.Sc Computer Science graduate (2026) based in Hyderabad, working towards a SOC L1 role. I practise the daily work of an analyst: reading SSH logs in Splunk, reading packet captures in Wireshark, triaging phishing emails and writing incident reports, and hardening Linux hosts. I use AI tools to help draft reports, and I still check every finding against the original log or email.
 
-Built an **AI-Powered SOC Incident Responder** from scratch using Python and Groq AI API — starting from zero Python knowledge and completing it in 10 days!!
+Built a small Python tool that reads a sample SSH auth log, lists the failed logins, and asks an AI model to draft an incident report. It is a learning project and the log in the repo is sample data.
 
-Seeking an entry-level **SOC Analyst** or **AI Security** role to apply hands-on project experience in real-world threat detection and incident response.
+Open to SOC Analyst (L1) and Cybersecurity Analyst roles in Hyderabad, Bangalore or remote. Available immediately.
 
 ---
 
