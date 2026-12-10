@@ -6,12 +6,18 @@
 
 ## 👨‍💻 About This Project
 
-This folder contains my Python learning journey focused entirely on 
-SOC (Security Operations Center) automation and AI integration.
-Started from zero Python knowledge and built a fully working 
-AI-Powered SOC Incident Responder in 10 days.
+This folder contains my Python learning journey focused entirely on SOC (Security Operations Center) automation and AI integration.
+Started from zero Python knowledge and built a fully working AI-Powered SOC Incident Responder in 10 days.
 
 ---
+
+# Python SOC practice
+
+Small Python scripts I wrote while learning, all pointed at SOC work: reading a log, counting failed logins, drafting a report.
+
+The script that matters is day9_soc_responder.py. It reads a sample auth.log, picks out the FAILED lines, sends them to an AI model through the Groq API and prints a short incident report.
+
+The auth.log in this folder is sample data I wrote by hand, not a real server log.
 
 ## 🚀 What I Built
 
