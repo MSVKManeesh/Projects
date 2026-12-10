@@ -181,8 +181,6 @@ Developed a Bash-based file encryption and decryption tool using OpenSSL impleme
 | Fundamentals of Red Hat Enterprise Linux 9 (RH066X) | Red Hat | ✅ Completed |
 | Introduction to Linux (LFS101X) | The Linux Foundation | ✅ Completed |
 | Python Essentials 1 | Cisco Networking Academy | ✅ Completed |
-| Certified in Cybersecurity (CC) | ISC2 | 🔄 In Progress |
-| Introduction to Generative AI | Google Cloud | 🔄 In Progress |
 
 ---
 
